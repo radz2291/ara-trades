@@ -1,0 +1,45 @@
+# Exclude project-codebase folder entirely
+project-codebase/
+
+# Exclude all nested .git directories
+*/.git
+*/*/.git
+*/*/*/.git
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node modules (if any)
+node_modules/
+*/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+target/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
